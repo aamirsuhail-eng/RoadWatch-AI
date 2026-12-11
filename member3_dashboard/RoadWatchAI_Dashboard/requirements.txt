@@ -1,5 +1,12 @@
-streamlit
-streamlit-webrtc
-pandas
-Pillow
-reportlab
+streamlit==1.67.0
+streamlit-webrtc==0.79.1
+av==19.0.2
+opencv-python==4.11.0.86
+numpy==2.5.5
+ultralytics==8.4.231
+pandas==3.1.1
+Pillow==13.0.0
+reportlab==5.1.3
+requests==2.32.3
+geopy==2.5.0
+python-dotenv==0.21.0
