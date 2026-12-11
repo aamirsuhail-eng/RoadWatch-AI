@@ -56,7 +56,7 @@ def find_nearby_hospitals(latitude, longitude, radius=5000):
                 server,
                 data={"data": query},
                 headers=headers,
-                timeout=45
+                timeout=12
             )
 
             response.raise_for_status()
