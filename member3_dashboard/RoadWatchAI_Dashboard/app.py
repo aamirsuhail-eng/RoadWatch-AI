@@ -26,7 +26,11 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
-
+    
+for key in ("SENDER_EMAIL", "APP_PASSWORD"):
+    if key in st.secrets:
+        os.environ[key] = str(st.secrets[key])
+        
 from integration.incident_store import get_incidents
 from integration.dashboard_camera import RoadWatchDashboardProcessor
 
