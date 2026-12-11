@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# Temporary debugging and backup files
+apply_*.py
+*.before_*
+*.before_*.bak
+*_backup.py
+*_before_*.py
+
+# Duplicate unused model
+member1_backend/RoadWatchAI_Member1_Backend/yolo11n.pt

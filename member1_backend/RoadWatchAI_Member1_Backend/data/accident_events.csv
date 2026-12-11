@@ -1,0 +1,4 @@
+timestamp,event_type,description
+2026-12-04T23:07:30+05:30,Vehicle Detected,Vehicle entered the monitored road area
+2026-12-04T23:08:35+05:30,Accident Detected,Accident event recorded during testing
+2026-12-04T23:09:00+05:30,Alert Generated,Emergency alert event recorded during testing
