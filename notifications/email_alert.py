@@ -97,7 +97,7 @@ or acted on this message.
         message.set_content(email_body)
 
         # Connect securely to Gmail
-        with smtplib.SMTP("smtp.gmail.com", 587) as server:
+        with smtplib.SMTP("smtp.gmail.com", 587, timeout=15) as server:
 
             server.starttls()
 
